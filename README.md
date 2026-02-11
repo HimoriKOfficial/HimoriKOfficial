@@ -1,16 +1,41 @@
-## Hi there 👋
+# HimoriK
 
-<!--
-**HimoriKOfficial/HimoriKOfficial** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Official technology brand.
 
-Here are some ideas to get you started:
+HimoriK is a technology-focused brand building modern software solutions, digital systems, and innovative platforms.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+🌐 Official Website  
+https://himorik.com  
+
+---
+
+📡 Official Social Accounts
+
+Instagram  
+https://www.instagram.com/himorik  
+
+X  
+https://x.com/HimoriKOfficial  
+
+YouTube  
+https://www.youtube.com/@HimoriK  
+
+TikTok  
+https://www.tiktok.com/@himorikofficial  
+
+---
+
+## About
+
+HimoriK is focused on:
+
+- Software Development  
+- Web Systems  
+- Digital Infrastructure  
+- Technology Innovation  
+
+---
+
+© 2026 HimoriK. All rights reserved.
